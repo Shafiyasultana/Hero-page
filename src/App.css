@@ -1,0 +1,47 @@
+#background-img{
+    background-image: url('https://i.ytimg.com/vi/Qo84sV_6THY/maxresdefault.jpg');
+     background-size: cover;
+     height:1000px;
+     width:1500px;
+     background-color: aqua;
+    
+     background-repeat: no-repeat;
+}
+     
+
+
+#parentNav{  
+    display:flex;
+   
+    list-style: none;
+    gap:180px;
+    font-size: 20px;
+    color:black;
+    padding: 30px;
+    padding-top: 10px;
+    height:8px;
+}
+    
+
+#parentNav:hover{
+    color: rgb(212, 199, 199);
+}
+#Hd{
+   margin-top:200px;   
+
+}
+#heading1{
+   margin-top: 20px;
+    font-size: 80px;
+   width:30px;
+    
+}
+#heading2{
+    margin-top: 0px;
+    font-size: 30px;
+   
+ 
+}
+#btn{
+   
+}
